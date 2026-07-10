@@ -45,7 +45,7 @@ export default function Hero() {
         >
           <div style={{ width: "350px", height: "350px", borderRadius: "50%", background: "linear-gradient(135deg, var(--primary-light), var(--primary))", padding: "10px", boxShadow: "0 25px 50px -12px rgba(59, 130, 246, 0.5)" }}>
              <div style={{ width: "100%", height: "100%", borderRadius: "50%", background: "var(--background)", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
-                <img src="/profile.jpg" alt="Nelvis" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                <img src="/profile.png" alt="Nelvis" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
              </div>
           </div>
           {/* Decorative glass elements */}
