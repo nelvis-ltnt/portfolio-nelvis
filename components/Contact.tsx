@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Send, User, MessageSquare, Loader2 } from "lucide-react";
+import { Send, User, MessageSquare, Loader2, Linkedin, Github } from "lucide-react";
 
 export default function Contact() {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
@@ -95,6 +95,30 @@ export default function Contact() {
                 <div>
                   <div style={{ fontSize: "0.875rem", opacity: 0.7 }}>Phone</div>
                   <div style={{ fontWeight: 600 }}>0834 200 604</div>
+                </div>
+              </div>
+
+              <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+                <div style={{ width: "40px", height: "40px", borderRadius: "50%", background: "rgba(255,255,255,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                  <Linkedin size={20} />
+                </div>
+                <div>
+                  <div style={{ fontSize: "0.875rem", opacity: 0.7 }}>LinkedIn</div>
+                  <a href="https://www.linkedin.com/in/nhattanletran/" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600, textDecoration: "underline" }}>
+                    linkedin.com/in/nhattanletran
+                  </a>
+                </div>
+              </div>
+
+              <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+                <div style={{ width: "40px", height: "40px", borderRadius: "50%", background: "rgba(255,255,255,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                  <Github size={20} />
+                </div>
+                <div>
+                  <div style={{ fontSize: "0.875rem", opacity: 0.7 }}>GitHub</div>
+                  <a href="https://github.com/nelvis-ltnt" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600, textDecoration: "underline" }}>
+                    github.com/nelvis-ltnt
+                  </a>
                 </div>
               </div>
             </div>
